@@ -57,7 +57,7 @@ const SKILLS_DATA = [
   {
     index: '01',
     name: 'Public Speaking',
-    tag: 'Komunikasi & Presentasi',
+    tag: 'Komunikasi',
     context: 'Kemampuan komunikasi verbal yang tercantum pada CV serta selaras dengan keterlibatan sebagai LO Pembicara, LO Moderator, dan proyek Talkshow serta Reportase Video.'
   },
   {
